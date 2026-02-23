@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>Redirect Page</title>
+</head>
+<body>
+  <h1>Redirect Page</h1>
+  <p>This page will automatically redirect you to the translation page.</p>
+  <p>If the redirect does not happen, please <a id="link" href="#">click here</a>.</p>
+
+  <script>
+    // ここだけ変えればOK
+    const redirectURL = "https://translate.google.co.jp/?hl=ja&sl=ja&tl=en&text=津波警報の地域では…%0A%0A高台や津波避難ビルなどへ直ちに避難！%0A%0Aただし…%0A%0A・津波が来るまで時間がない%EF%BC%8Fもう来ている%0A・火災､渋滞､液状化などで避難が困難である%0A・強い揺れで避難が困難である%0A%0Aこのような場合は、%0A頑丈でできる限り高く、倒壊リスクが低い建物%0A(行ける限りで最も安全な建物)に避難すること！&op=translate";
+
+    // 自動リダイレクト
+    window.location.href = redirectURL;
+
+    // リンク先も同じURLに設定
+    document.getElementById("link").href = redirectURL;
+  </script>
+</body>
+</html>
